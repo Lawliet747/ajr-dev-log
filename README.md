@@ -6,13 +6,13 @@ It is the successor to AJR Vlogs, which began as a college lab exercise in 2020 
 
 The site is live at https://ajrdevlog.pages.dev/ (hosted on Cloudflare Pages).
 
-**Version:** 3.6.3 (November 7, 2026). See [Release notes](#release-notes).
+**Version:** 3.6.4 (December 1, 2026). See [Release notes](#release-notes).
 
 ## What's on the page
 
 - **Hero:** a full-width photo behind the split ice and ember name, with a rare glitch flash on both the name and the background, then a one-line tagline and two buttons.
 - **About:** portrait, short bio, a tech support career paragraph, a "How I got here" timeline and a quote. On desktop the timeline sits under the portrait, beside the bio.
-- **Projects:** the Detective Conan Watch Order checklist (live), the Minaw Official Website (in development), and one "coming soon" card ready to be filled in.
+- **Projects:** the Detective Conan Watch Order checklist (live), the Minaw Official Website (in development), and the AJR Pre-Loved Finds shop (live).
 - **Footer:** your name and a short line about you, an Explore column (About, Projects, Contact), a Connect column (Email, Messenger, LinkedIn), then the copyright line and a Back to top link.
 - **Contact:** a short intro, one note for general questions and one for recruiters and anyone interested in my CV, contact links with icons, and a working contact form.
 
@@ -36,6 +36,7 @@ assets/
   projects/
     watch-order.svg  Icon for the Detective Conan Watch Order project card
     minaw.svg        Icon for the Minaw Official Website project card
+    thrift-shop.svg  Icon for the AJR Pre-Loved Finds project card
   images/
     portrait.jpg  Photo shown in the About section
     background-desktop.webp  Hero photo for desktops and tablets held sideways
@@ -60,7 +61,7 @@ Then visit http://localhost:8000.
 The Projects section is in `index.html`, between About and Contact. Each project is one `<li class="project-card">`.
 
 - **Full cards:** the first two cards are full examples. Each has an icon (`assets/projects/watch-order.svg` and `assets/projects/minaw.svg`), a status ("Live" or "In development"), a title, a description, a list of tools (`project-tags`) and an "Open the app" link. Copy that card to add another project, and put its icon in `assets/projects/`. The link opens in a new tab with `rel="noopener"`.
-- **Placeholder card:** the last card still says "Coming soon". To fill one in, change the status text, the `<h3>` title and the description, then add the icon, tools list and link as in the first two cards.
+- **Adding a project:** every card is filled in now. To add a fourth, copy one `<li class="project-card">` block in `index.html`, then change the status, the `<h3>` title, the description, the tools list, the link and the icon in `assets/projects/`. For a card that is not ready, drop the icon and link and use the status "Coming soon".
 - **Hiding the section:** comment out the whole `<section class="projects">` block and the Projects item in the header nav.
 - **Images:** the Content Security Policy only allows images from this site, so keep project icons and screenshots inside `assets/`. Outside links are fine, since they are ordinary links and not loaded content.
 
@@ -135,6 +136,13 @@ After a change to the preview image or the sharing tags, paste the site address 
 - The CV is deliberately not published. The contact section asks recruiters to use the form so that it can be shared on request.
 
 ## Release notes
+
+### v3.6.4 (December 1, 2026)
+
+- Filled in the third project card, which was the last "Coming soon" placeholder: **AJR Pre-Loved Finds**, status "Live", with a short description, the HTML, CSS and JavaScript tags and a "Visit the shop" link to https://ajr-preloved-thrift-finds.pages.dev/.
+- Added `assets/projects/thrift-shop.svg`, the card icon.
+- Updated the Projects intro line to "Two are live, one is in development, and more are on the way."
+- No scripts or third-party resources were added, so the Content Security Policy is unchanged.
 
 ### v3.6.3 (November 7, 2026)
 
